@@ -41,22 +41,22 @@
     "prepare": "bask prepare"
   },
   "devDependencies": {
-    "@adamhl8/bask": "^0.6.1",
-    "@adamhl8/configs": "^4.1.1",
+    "@adamhl8/bask": "^0.9.0",
+    "@adamhl8/configs": "^4.3.1",
     "@arethetypeswrong/core": "^0.18.5",
-    "@commitlint/cli": "^21.2.4",
-    "@commitlint/config-conventional": "^21.2.4",
-    "@types/bun": "^1.4.4",
-    "knip": "^6.45.1",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "@types/bun": "^1.4.5",
+    "knip": "^6.56.2",
     "markdown-toc": "^1.2.0",
-    "oxfmt": "^0.78.0",
-    "oxlint": "^1.93.0",
-    "oxlint-tsgolint": "^7.0.2007",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
+    "oxlint-tsgolint": "^7.1.2000",
     "publint": "^0.3.25",
-    "release-it": "^21.1.2",
+    "release-it": "^21.3.0",
     "release-it-git-cliff": "^0.2.1",
-    "tsdown": "^0.23.7",
-    "typescript": "7.1.0-beta"
+    "tsdown": "^0.23.10",
+    "typescript": "7.1.2"
   },
   "engines": {
     "node": ">=24"
